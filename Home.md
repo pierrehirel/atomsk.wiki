@@ -1,3 +1,3 @@
 Welcome to the Atomsk wiki!
 
-For more information on Atomsk, please visit the official page: http://atomsk.univ-lille1.fr
+For more information on Atomsk, please visit the official page: https://atomsk.univ-lille.fr
